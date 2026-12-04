@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T13:44:33.724441",
+  "timestamp": "2026-12-04T19:58:59.838283",
   "steps_ran": [
     "T0",
     "T1",
@@ -26,7 +26,7 @@
       "f7_limit_proximity",
       "f8_volume_ratio"
     ],
-    "elapsed": 0.0017273426055908203,
+    "elapsed": 0.0017712116241455078,
     "file": "/home/runner/work/claw-v134/claw-v134/cloud_outputs/holy_grail_signals.json",
     "message": "系统在线，但当前无任何因子经样本外(OOS)验证 PROMOTE；按诚实重建铁律不输出任何买入信号，本推送仅作在线/空仓提示。"
   }
