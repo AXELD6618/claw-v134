@@ -27,7 +27,7 @@
     "T5": {
       "consecutive_failures": 0,
       "last_failure": "2026-10-16T11:49:38.798628",
-      "last_success": "2026-12-08T12:41:32.481435",
+      "last_success": "2026-12-08T18:57:50.103003",
       "last_error": "object of type 'int' has no len()",
       "last_status": "ok"
     },
