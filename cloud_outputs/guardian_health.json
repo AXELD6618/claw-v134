@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T07:06:33.133468",
+  "timestamp": "2026-12-10T15:03:23.678900",
   "status": "DEGRADED",
   "checks": {
     "T0": "ok_today",
@@ -38,7 +38,7 @@
     "T4",
     "T5"
   ],
-  "disk_free_gb": 90.1,
+  "disk_free_gb": 89.3,
   "network": "OK",
   "completion_pct": 43,
   "total_steps": 7,
