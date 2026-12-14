@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-14T12:06:04.577302",
+  "timestamp": "2026-12-14T15:16:19.262847",
   "status": "CRITICAL",
   "checks": {
     "T0": "stale",
@@ -53,9 +53,10 @@
     "T3",
     "T4",
     "T5",
-    "NIGHT"
+    "NIGHT",
+    "BATTLE"
   ],
-  "disk_free_gb": 86.7,
+  "disk_free_gb": 86.3,
   "network": "OK",
   "completion_pct": 0,
   "total_steps": 7,
