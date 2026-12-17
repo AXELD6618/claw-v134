@@ -1,9 +1,8 @@
 {
-  "timestamp": "2026-12-16T22:46:16.016674",
+  "timestamp": "2026-12-17T02:57:32.595324",
   "steps_dispatched": [
-    "T0",
-    "T1"
+    "T0"
   ],
-  "success_count": 2,
+  "success_count": 1,
   "failed_count": 0
 }
