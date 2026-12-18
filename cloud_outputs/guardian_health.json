@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T02:46:06.081805",
+  "timestamp": "2026-12-18T06:15:49.285600",
   "status": "DEGRADED",
   "checks": {
     "T0": "stale",
@@ -48,9 +48,11 @@
     }
   ],
   "self_healing_dispatched": [
-    "T0"
+    "T0",
+    "T1",
+    "T3"
   ],
-  "disk_free_gb": 85.8,
+  "disk_free_gb": 88.8,
   "network": "OK",
   "completion_pct": 0,
   "total_steps": 7,
