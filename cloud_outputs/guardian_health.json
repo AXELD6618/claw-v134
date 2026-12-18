@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T20:06:53.390275",
+  "timestamp": "2026-12-18T23:40:50.317760",
   "status": "OK",
   "checks": {
     "T0": "ok_today",
@@ -12,7 +12,7 @@
   },
   "stale_steps": [],
   "self_healing_dispatched": [],
-  "disk_free_gb": 85.7,
+  "disk_free_gb": 85.8,
   "network": "OK",
   "completion_pct": 100,
   "total_steps": 7,
