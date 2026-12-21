@@ -1,19 +1,13 @@
 {
-  "timestamp": "2026-12-21T16:39:31.259054",
+  "timestamp": "2026-12-21T20:16:21.988056",
   "steps_to_dispatch": [
-    "NIGHT",
-    "BATTLE"
+    "NIGHT"
   ],
   "reason": [
     {
       "step": "NIGHT",
       "reason": "not_from_today",
       "last_run": "2026-12-18T16:59:41.372731"
-    },
-    {
-      "step": "BATTLE",
-      "reason": "not_from_today",
-      "last_run": "2026-12-18T18:37:09.718547"
     }
   ]
 }
