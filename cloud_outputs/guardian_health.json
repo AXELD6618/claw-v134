@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T14:39:33.079541",
+  "timestamp": "2026-12-23T15:54:52.517033",
   "status": "OK",
   "checks": {
     "T0": "ok_today",
@@ -8,29 +8,23 @@
     "T4": "ok_today",
     "T5": "ok_today",
     "NIGHT": "stale",
-    "BATTLE": "stale"
+    "BATTLE": "ok_today"
   },
   "stale_steps": [
     {
       "step": "NIGHT",
       "reason": "not_from_today",
       "last_run": "2026-12-22T18:25:24.605452"
-    },
-    {
-      "step": "BATTLE",
-      "reason": "not_from_today",
-      "last_run": "2026-12-22T20:11:13.294001"
     }
   ],
   "self_healing_dispatched": [
-    "NIGHT",
-    "BATTLE"
+    "NIGHT"
   ],
-  "disk_free_gb": 85.4,
+  "disk_free_gb": 85.8,
   "network": "OK",
-  "completion_pct": 71,
+  "completion_pct": 86,
   "total_steps": 7,
-  "ok_today_count": 5,
-  "stale_count": 2,
+  "ok_today_count": 6,
+  "stale_count": 1,
   "is_trading_day": true
 }
