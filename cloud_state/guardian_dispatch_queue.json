@@ -1,23 +1,11 @@
 {
-  "timestamp": "2026-12-31T07:42:39.862143",
+  "timestamp": "2026-12-31T10:19:56.557879",
   "steps_to_dispatch": [
-    "T0",
-    "T1",
     "T3",
     "T4",
     "T5"
   ],
   "reason": [
-    {
-      "step": "T0",
-      "reason": "not_from_today",
-      "last_run": "2026-12-30T09:46:12.119036"
-    },
-    {
-      "step": "T1",
-      "reason": "not_from_today",
-      "last_run": "2026-12-30T11:01:02.129592"
-    },
     {
       "step": "T3",
       "reason": "not_from_today",
