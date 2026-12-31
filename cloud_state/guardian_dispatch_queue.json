@@ -1,19 +1,43 @@
 {
-  "timestamp": "2026-12-30T16:33:41.708760",
+  "timestamp": "2026-12-31T02:57:45.399216",
   "steps_to_dispatch": [
-    "NIGHT",
-    "BATTLE"
+    "T0"
   ],
   "reason": [
     {
+      "step": "T0",
+      "reason": "not_from_today",
+      "last_run": "2026-12-30T09:46:12.119036"
+    },
+    {
+      "step": "T1",
+      "reason": "not_from_today",
+      "last_run": "2026-12-30T11:01:02.129592"
+    },
+    {
+      "step": "T3",
+      "reason": "not_from_today",
+      "last_run": "2026-12-30T13:53:19.351141"
+    },
+    {
+      "step": "T4",
+      "reason": "not_from_today",
+      "last_run": "2026-12-30T14:10:32.038066"
+    },
+    {
+      "step": "T5",
+      "reason": "not_from_today",
+      "last_run": "2026-12-30T14:39:04.392421"
+    },
+    {
       "step": "NIGHT",
       "reason": "not_from_today",
-      "last_run": "2026-12-29T19:18:15.831641"
+      "last_run": "2026-12-30T18:48:19.153757"
     },
     {
       "step": "BATTLE",
       "reason": "not_from_today",
-      "last_run": "2026-12-29T21:02:44.887180"
+      "last_run": "2026-12-30T20:31:58.918889"
     }
   ]
 }
