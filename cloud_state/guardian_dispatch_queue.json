@@ -1,25 +1,9 @@
 {
-  "timestamp": "2027-01-01T12:04:53.291545",
+  "timestamp": "2027-01-01T19:48:28.214756",
   "steps_to_dispatch": [
-    "T4",
-    "T5"
+    "BATTLE"
   ],
   "reason": [
-    {
-      "step": "T4",
-      "reason": "not_from_today",
-      "last_run": "2026-12-31T14:23:37.706329"
-    },
-    {
-      "step": "T5",
-      "reason": "not_from_today",
-      "last_run": "2026-12-31T14:50:12.414097"
-    },
-    {
-      "step": "NIGHT",
-      "reason": "not_from_today",
-      "last_run": "2026-12-31T19:10:08.493268"
-    },
     {
       "step": "BATTLE",
       "reason": "not_from_today",
